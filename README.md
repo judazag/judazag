@@ -12,7 +12,7 @@ Construyo sistemas de IA que funcionan fuera del notebook. Soy co-fundador de **
 #### 4Software — Co-fundador & AI Engineer · 2026 – presente
 Startup de IA para el sector farmacéutico y de salud, nacida a partir de [InvimaAI](https://github.com/anpexp/InvimaAI).
 
-**Farma Assist (primer producto, MVP)**: consultoría farmacéutica por WhatsApp que verifica los medicamentos del paciente contra el registro oficial de INVIMA y le prepara un informe al químico farmacéutico.
+**Farma Assist**: consultoría farmacéutica por WhatsApp que verifica los medicamentos del paciente contra el registro oficial de INVIMA y le prepara un informe al químico farmacéutico.
 
 #### Federación Nacional de Cafeteros de Colombia — Desarrollador de Software · 2025
 *Proyecto bajo acuerdo de confidencialidad.*
